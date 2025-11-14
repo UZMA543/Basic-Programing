@@ -10,3 +10,16 @@ function isPrime (num) {
 }
       // Test krne k liy 
 console.log(isPrime(11)); // true
+
+
+//prime number function
+function evenOdd(num) {
+    if (num % 2 === 0) {
+        return  true;  // even number
+    } else {
+        return false;  // odd number
+    }
+}
+
+// Test krne k liy 
+console.log(evenOdd( 10)); // true
